@@ -8,5 +8,5 @@
 <text x="24" y="54" font-family="zDisplay, sans-serif" font-weight="900" font-size="24" fill="url(#c)">TASKIQ-POSTGRESQL</text>
 <text x="24" y="78" font-family="zMono, monospace" font-size="12" fill="#f4e8e8">Broker, result backend and schedule source for taskiq,</text>
 <text x="24" y="94" font-family="zMono, monospace" font-size="12" fill="#f4e8e8">all in one PostgreSQL database.</text>
-<text x="24" y="114" font-family="zMono, monospace" font-size="11" letter-spacing="1.5" fill="#937f80">PY <tspan fill="#ff9a3c">■</tspan>  <tspan font-family="zDisplay, sans-serif">★</tspan> 31  <tspan fill="#ff9a3c">■</tspan>  V0.4.1  <tspan fill="#ff9a3c">■</tspan>  PYPI</text>
+<text x="24" y="114" font-family="zMono, monospace" font-size="11" letter-spacing="1.5" fill="#937f80">PY <tspan fill="#ff9a3c">■</tspan>  <tspan font-family="zDisplay, sans-serif">★</tspan> 31  <tspan fill="#ff9a3c">■</tspan>  V0.5.0  <tspan fill="#ff9a3c">■</tspan>  PYPI</text>
 </svg>
